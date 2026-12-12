@@ -1,0 +1,10 @@
+# Security-sensitive source and policy. GitHub requests a review from either
+# account; the protected test/main ruleset will require a code-owner approval.
+# This file owns itself so later policy edits require review.
+/.github/CODEOWNERS @RevealUIStudio
+/.github/workflows/ @RevealUIStudio
+
+# Leak-scan policy. This repo has no auth, session, or secret-handling
+# source paths yet, so none are listed here.
+/scripts/check-no-private-leaks.sh @RevealUIStudio
+/scripts/check-client-leaks.sh @RevealUIStudio
